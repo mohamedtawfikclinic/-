@@ -34,3 +34,4 @@ Status: drafts only — awaiting user approval before vidiq_social_post_publish.
 ## Publish log
 - 2026-11-28 07:40 UTC: user approved. Published (scheduled) 1 https://www.youtube.com/watch?v=6yk7tII0OVw · 2 https://www.youtube.com/watch?v=7mV63w8cL6o · 3 https://www.youtube.com/watch?v=HDYGlNXIAzM
 - vidIQ free plan: 3 YouTube uploads/day (resets 08:00 UTC). 4-6 queued for 2026-11-28 08:05 UTC, 7 for 2026-11-29 08:05 UTC (send_later reminders).
+- 2026-11-28 08:05 UTC: published (scheduled) 4 https://www.youtube.com/watch?v=cfbYEpibWYA · 5 https://www.youtube.com/watch?v=quwg6b1mW-0 · 6 https://www.youtube.com/watch?v=z4BspQmfTfw. Remaining: 7 (reminder 2026-11-29 08:05 UTC).
