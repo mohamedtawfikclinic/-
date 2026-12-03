@@ -26,3 +26,7 @@ Deadline: vidIQ allows 3 YouTube uploads/day (reset 08:00 UTC) → VOs needed by
 | 6 | 2026-12-10 | النسكافيه ولا القهوة.. مين أقوى؟ | 21b6db8b-b72c-4143-9555-b812eef4a5c3 | bf6a9b5b | fd8f65ee-6cea-4839-a4c1-a0cb0b44231c | https://assets.vidiq.com/compositions/259e765e-2e2b-47d5-a088-049bd28d89fb/p0pz1mvpfuch02vjyz84rn7f.mp4 |
 | 7 | 2026-12-11 | القهوة التركي ولا الإسبرسو؟ | 5593dc64-d2f7-4a22-831b-ac0cfc63faf1 | 6f0a5904 | 335b5890-6d93-4fcf-9e95-185fd1c6569b | https://assets.vidiq.com/compositions/259e765e-2e2b-47d5-a088-049bd28d89fb/y48v4834el63htb6osm3hclu.mp4 |
 Status: drafts only — awaiting user approval before vidiq_social_post_publish (max 3 YouTube uploads/day; 1-3 first, then 4-6, then 7).
+
+## Publish log
+- 2026-12-03 20:35 UTC: user approved ("موافق انشر"). Published (scheduled) 1 https://www.youtube.com/watch?v=-aAaFiJ0Hf4 · 2 https://www.youtube.com/watch?v=bmSeDHfx2GE · 3 https://www.youtube.com/watch?v=lIB6Owk0aYg
+- Daily limit reached. 4-6 queued for 2026-12-04 08:05 UTC (trig_016nXvBqGRyACTj4iDyPEPfY), 7 for 2026-12-05 08:05 UTC (trig_01DtjPeuiY4FEUWN9aXEB54H).
