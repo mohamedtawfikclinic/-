@@ -31,3 +31,4 @@ Status: drafts only — awaiting user approval before vidiq_social_post_publish 
 - 2026-12-03 20:35 UTC: user approved ("موافق انشر"). Published (scheduled) 1 https://www.youtube.com/watch?v=-aAaFiJ0Hf4 · 2 https://www.youtube.com/watch?v=bmSeDHfx2GE · 3 https://www.youtube.com/watch?v=lIB6Owk0aYg
 - Daily limit reached. 4-6 queued for 2026-12-04 08:05 UTC (trig_016nXvBqGRyACTj4iDyPEPfY), 7 for 2026-12-05 08:05 UTC (trig_01DtjPeuiY4FEUWN9aXEB54H).
 - 2026-12-04 08:10 UTC: published (scheduled) 4 https://www.youtube.com/watch?v=HsgZdz9B3_4 (Dec 8) · 5 https://www.youtube.com/watch?v=JDEc7jqepbU (Dec 9) · 6 https://www.youtube.com/watch?v=whgtbYTN-_U (Dec 10)
+- 2026-12-05 08:37 UTC: published (scheduled) 7 https://www.youtube.com/watch?v=XGmn9n3K5e0 (Dec 11). Batch 2 complete.
