@@ -16,3 +16,18 @@ Plan: VO + transcribe + render + compose Dec 7–8 → send to user for approval
 | 7 | Dec 18 | الموبايل قبل النوم بيعمل فيك إيه؟ | بتمسك الموبايل في السرير... ومش جايلك نوم؟ / النور اللي طالع من الشاشة... بيقلل هرمون النوم، اللي اسمه الميلاتونين. / والفيديوهات والرسايل... بتخلي مخك صاحي. / عشان كده... سيب الموبايل قبل النوم بنص ساعة. / ولو لازم تمسكه... وطّي الإضاءة، وشغّل الوضع الليلي. / تابع معلومة صغننة. |
 
 Change vs. approved list: #2 «بتنام بعد الأكل على طول؟» overlapped with #1, replaced by left-side sleeping for night heartburn.
+
+## Production log (2026-12-07)
+
+VO job job_bd5a89e0 (Haytham, 142.5s, 56 credits). Masters: videos/ma3lomat/batch3/ (commit d592795). Composed with VO, no captions.
+Drafts (YouTube public, cat 27, 20:00 Cairo) — NOT published, waiting for user approval:
+
+| # | date | uploadId | postId | revision |
+|---|------|----------|--------|----------|
+| 1 | Dec 12 | 9cd56411-d3c5-4ad0-82b3-dec3cec4d979 | c1f9ae20-f09b-4552-a84e-75363c808714 | b95ba64e |
+| 2 | Dec 13 | 84b86901-b383-4f22-8dac-3d38639a2a57 | 2bc87ead-bac2-463c-9eb2-46b434ed35b1 | d08df589 |
+| 3 | Dec 14 | 32683017-0691-46a2-be91-32dfbb4fac3f | 12d8574c-2279-4ae7-bed5-5b025169db34 | 856aea97 |
+| 4 | Dec 15 | 1bf970db-ccc9-4914-ab5a-85d7268b229e | 473d74d3-1f90-463b-a628-796ede573c44 | c5fb956c |
+| 5 | Dec 16 | 2dae21be-2150-4c25-905c-68e0fafb5933 | 4a693748-edf8-4684-989a-e2381cd8027a | f3033a3a |
+| 6 | Dec 17 | 2d4ad161-ee52-4199-b6bf-f4e69bd6c096 | ce956221-f0e4-4d22-901c-a0cac2e8579e | d3817d52 |
+| 7 | Dec 18 | 6a2a974c-232d-4901-b8f6-9872d4bf223a | 110dcc6c-ee30-4d03-8907-be54440b55bd | d431c9f4 |
